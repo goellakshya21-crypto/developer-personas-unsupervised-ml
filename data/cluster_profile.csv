@@ -1,0 +1,5 @@
+cluster,n,avg_files,avg_churn,top_time,pct_weekend,label
+0,73,5.0,373.8,Morning,100.0,Weekend Warriors
+1,59,3.4,197.1,Evening,13.6,Evening Coders
+2,98,54.4,7552.1,Morning,24.5,Mega Merges
+3,143,2.5,145.6,Morning,0.0,Quick Fixes
